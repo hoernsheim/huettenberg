@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-29T22:07+00:00",
+ "aktualisiert": "2026-11-30T17:16+00:00",
  "verein": "TV Hüttenberg",
  "titel": "Handball in Hüttenberg",
  "leitsatz": "Für alle, die in Hüttenberg Handball leben: auf der Tribüne, an der Seitenlinie und vor allem für unsere Jugend. Ihr sorgt dafür, dass in unseren Hallen jedes Wochenende Leben ist.",
@@ -293,7 +293,7 @@
      "gast": "HSG Rodgau/N.-Roden II",
      "ergebnis": "33:28",
      "meeting": "8256553",
-     "genehmigt": false,
+     "genehmigt": true,
      "halbzeit": "15:13",
      "ort": "Sporthalle Hüttenberg"
     },
@@ -3546,7 +3546,7 @@
      "gast": "HSG Linden",
      "ergebnis": "39:22",
      "meeting": "8380054",
-     "genehmigt": false,
+     "genehmigt": true,
      "halbzeit": "20:10",
      "ort": "Sporthalle Hüttenberg"
     },
@@ -6495,8 +6495,8 @@
      "s": 6,
      "u": 0,
      "n": 0,
-     "tore": "55:21",
-     "diff": "+34",
+     "tore": "30:0",
+     "diff": "+30",
      "punkte": "12:0"
     },
     {
@@ -6506,7 +6506,7 @@
      "s": 4,
      "u": 0,
      "n": 2,
-     "tore": "42:32",
+     "tore": "20:10",
      "diff": "+10",
      "punkte": "8:4"
     },
@@ -6517,8 +6517,8 @@
      "s": 4,
      "u": 0,
      "n": 2,
-     "tore": "41:35",
-     "diff": "+6",
+     "tore": "20:10",
+     "diff": "+10",
      "punkte": "8:4"
     },
     {
@@ -6528,8 +6528,8 @@
      "s": 2,
      "u": 0,
      "n": 4,
-     "tore": "32:30",
-     "diff": "+2",
+     "tore": "10:20",
+     "diff": "-10",
      "punkte": "4:8"
     },
     {
@@ -6539,7 +6539,7 @@
      "s": 2,
      "u": 0,
      "n": 4,
-     "tore": "32:42",
+     "tore": "10:20",
      "diff": "-10",
      "punkte": "4:8"
     },
@@ -6550,8 +6550,8 @@
      "s": 0,
      "u": 0,
      "n": 6,
-     "tore": "10:52",
-     "diff": "-42",
+     "tore": "0:30",
+     "diff": "-30",
      "punkte": "0:12"
     }
    ],
@@ -6630,8 +6630,8 @@
      "gast": "mJSG Heuchelheim/Bieber",
      "ergebnis": "2:0",
      "meeting": "8472487",
-     "genehmigt": false,
-     "halbzeit": "20:8",
+     "genehmigt": true,
+     "halbzeit": "0:0",
      "ort": "Sporthalle Hüttenberg"
     },
     {
@@ -8183,7 +8183,7 @@
      "heim": "TV Hüttenberg",
      "gast": "HSG Butzbach",
      "ergebnis": null,
-     "meeting": null,
+     "meeting": "8381420",
      "genehmigt": false
     },
     {
