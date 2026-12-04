@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-30T17:16+00:00",
+ "aktualisiert": "2026-12-04T22:06+00:00",
  "verein": "TV Hüttenberg",
  "titel": "Handball in Hüttenberg",
  "leitsatz": "Für alle, die in Hüttenberg Handball leben: auf der Tribüne, an der Seitenlinie und vor allem für unsere Jugend. Ihr sorgt dafür, dass in unseren Hallen jedes Wochenende Leben ist.",
@@ -728,25 +728,25 @@
     },
     {
      "rang": 3,
-     "mannschaft": "MSG Lang-Göns/Kleenheim",
-     "spiele": 11,
+     "mannschaft": "TG Friedberg",
+     "spiele": 12,
      "s": 8,
      "u": 1,
-     "n": 2,
-     "tore": "368:321",
-     "diff": "+47",
-     "punkte": "17:5"
+     "n": 3,
+     "tore": "416:362",
+     "diff": "+54",
+     "punkte": "17:7"
     },
     {
      "rang": 4,
-     "mannschaft": "TG Friedberg",
-     "spiele": 11,
-     "s": 7,
+     "mannschaft": "MSG Lang-Göns/Kleenheim",
+     "spiele": 12,
+     "s": 8,
      "u": 1,
      "n": 3,
-     "tore": "372:339",
-     "diff": "+33",
-     "punkte": "15:7"
+     "tore": "397:353",
+     "diff": "+44",
+     "punkte": "17:7"
     },
     {
      "rang": 5,
@@ -772,6 +772,17 @@
     },
     {
      "rang": 7,
+     "mannschaft": "HSG Linden II",
+     "spiele": 12,
+     "s": 6,
+     "u": 0,
+     "n": 6,
+     "tore": "349:357",
+     "diff": "-8",
+     "punkte": "12:12"
+    },
+    {
+     "rang": 8,
      "mannschaft": "HSG Hungen/Lich",
      "spiele": 11,
      "s": 5,
@@ -782,26 +793,15 @@
      "punkte": "10:12"
     },
     {
-     "rang": 8,
-     "mannschaft": "HSG Linden II",
-     "spiele": 11,
-     "s": 5,
-     "u": 0,
-     "n": 6,
-     "tore": "317:328",
-     "diff": "-11",
-     "punkte": "10:12"
-    },
-    {
      "rang": 9,
      "mannschaft": "TUS Vollnkirchen",
-     "spiele": 11,
+     "spiele": 12,
      "s": 4,
      "u": 1,
-     "n": 6,
-     "tore": "322:376",
-     "diff": "-54",
-     "punkte": "9:13"
+     "n": 7,
+     "tore": "345:420",
+     "diff": "-75",
+     "punkte": "9:15"
     },
     {
      "rang": 10,
@@ -816,17 +816,6 @@
     },
     {
      "rang": 11,
-     "mannschaft": "HSG Mörlen",
-     "spiele": 10,
-     "s": 3,
-     "u": 1,
-     "n": 6,
-     "tore": "308:319",
-     "diff": "-11",
-     "punkte": "7:13"
-    },
-    {
-     "rang": 12,
      "mannschaft": "HSG Wettenberg II",
      "spiele": 11,
      "s": 3,
@@ -834,6 +823,17 @@
      "n": 7,
      "tore": "319:325",
      "diff": "-6",
+     "punkte": "7:15"
+    },
+    {
+     "rang": 12,
+     "mannschaft": "HSG Mörlen",
+     "spiele": 11,
+     "s": 3,
+     "u": 1,
+     "n": 7,
+     "tore": "343:355",
+     "diff": "-12",
      "punkte": "7:15"
     },
     {
@@ -850,13 +850,13 @@
     {
      "rang": 14,
      "mannschaft": "HSG Lumdatal II",
-     "spiele": 10,
-     "s": 1,
+     "spiele": 11,
+     "s": 2,
      "u": 0,
      "n": 9,
-     "tore": "246:358",
-     "diff": "-112",
-     "punkte": "2:18"
+     "tore": "282:393",
+     "diff": "-111",
+     "punkte": "4:18"
     }
    ],
    "spiele": [
@@ -2120,13 +2120,13 @@
     {
      "rang": 2,
      "mannschaft": "HSG Marburg",
-     "spiele": 8,
-     "s": 6,
+     "spiele": 9,
+     "s": 7,
      "u": 1,
      "n": 1,
-     "tore": "258:231",
-     "diff": "+27",
-     "punkte": "13:3"
+     "tore": "298:252",
+     "diff": "+46",
+     "punkte": "15:3"
     },
     {
      "rang": 3,
@@ -2208,13 +2208,13 @@
     {
      "rang": 10,
      "mannschaft": "HSG Lumdatal II",
-     "spiele": 9,
+     "spiele": 10,
      "s": 1,
      "u": 0,
-     "n": 8,
-     "tore": "203:277",
-     "diff": "-74",
-     "punkte": "2:16"
+     "n": 9,
+     "tore": "224:317",
+     "diff": "-93",
+     "punkte": "2:18"
     },
     {
      "rang": 11,
@@ -4086,22 +4086,22 @@
     },
     {
      "tag": "Sa",
-     "datum": "05.12.2026",
-     "zeit": "16:45",
-     "nr": "35",
-     "heim": "mJSG Melsungen/Körle/Guxhagen",
-     "gast": "TV Hüttenberg",
-     "ergebnis": null,
-     "meeting": null,
-     "genehmigt": false
-    },
-    {
-     "tag": "Sa",
      "datum": "12.12.2026",
      "zeit": "14:00",
      "nr": "37",
      "heim": "TV Hüttenberg",
      "gast": "HSG Hanau",
+     "ergebnis": null,
+     "meeting": null,
+     "genehmigt": false
+    },
+    {
+     "tag": "Fr",
+     "datum": "18.12.2026",
+     "zeit": "18:30",
+     "nr": "35",
+     "heim": "mJSG Melsungen/Körle/Guxhagen",
+     "gast": "TV Hüttenberg",
      "ergebnis": null,
      "meeting": null,
      "genehmigt": false
@@ -6928,25 +6928,25 @@
    "tabelle": [
     {
      "rang": 1,
-     "mannschaft": "TUS Vollnkirchen",
-     "spiele": 5,
-     "s": 5,
+     "mannschaft": "HSG Wettenberg",
+     "spiele": 6,
+     "s": 6,
      "u": 0,
      "n": 0,
-     "tore": "25:0",
-     "diff": "+25",
-     "punkte": "10:0"
+     "tore": "45:12",
+     "diff": "+33",
+     "punkte": "12:0"
     },
     {
      "rang": 2,
-     "mannschaft": "HSG Wettenberg",
-     "spiele": 5,
+     "mannschaft": "TUS Vollnkirchen",
+     "spiele": 6,
      "s": 5,
      "u": 0,
-     "n": 0,
-     "tore": "25:0",
-     "diff": "+25",
-     "punkte": "10:0"
+     "n": 1,
+     "tore": "37:20",
+     "diff": "+17",
+     "punkte": "10:2"
     },
     {
      "rang": 3,
@@ -7995,13 +7995,13 @@
     {
      "rang": 4,
      "mannschaft": "TV Hüttenberg",
-     "spiele": 8,
+     "spiele": 9,
      "s": 5,
      "u": 0,
-     "n": 3,
-     "tore": "233:218",
-     "diff": "+15",
-     "punkte": "10:6"
+     "n": 4,
+     "tore": "253:251",
+     "diff": "+2",
+     "punkte": "10:8"
     },
     {
      "rang": 5,
@@ -8017,13 +8017,13 @@
     {
      "rang": 6,
      "mannschaft": "HSG Butzbach",
-     "spiele": 7,
-     "s": 3,
+     "spiele": 8,
+     "s": 4,
      "u": 0,
      "n": 4,
-     "tore": "162:162",
-     "diff": "0",
-     "punkte": "6:8"
+     "tore": "195:182",
+     "diff": "+13",
+     "punkte": "8:8"
     },
     {
      "rang": 7,
@@ -8182,9 +8182,11 @@
      "nr": "39",
      "heim": "TV Hüttenberg",
      "gast": "HSG Butzbach",
-     "ergebnis": null,
+     "ergebnis": "20:33",
      "meeting": "8381420",
-     "genehmigt": false
+     "genehmigt": true,
+     "halbzeit": "10:18",
+     "ort": "Sporthalle Hüttenberg"
     },
     {
      "tag": "Sa",
@@ -8290,146 +8292,146 @@
     {
      "name": "Rudl, Mara",
      "nr": 20,
-     "einsaetze": 6,
-     "tore": 33,
+     "einsaetze": 7,
+     "tore": 35,
      "7m_tore": 11,
      "7m_versuche": 16,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 5.5
+     "tore_pro_spiel": 5.0
     },
     {
      "name": "Zörb, Matea",
      "nr": 8,
-     "einsaetze": 7,
-     "tore": 32,
-     "7m_tore": 7,
-     "7m_versuche": 11,
+     "einsaetze": 8,
+     "tore": 35,
+     "7m_tore": 8,
+     "7m_versuche": 12,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 4.57
+     "tore_pro_spiel": 4.38
     },
     {
      "name": "Schultze-Rhonhof, Marie Linnea",
      "nr": 3,
-     "einsaetze": 7,
+     "einsaetze": 8,
+     "tore": 34,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "zeitstrafen": 0,
+     "gelb": 0,
+     "rot": 0,
+     "tore_pro_spiel": 4.25
+    },
+    {
+     "name": "Feisel, Lina",
+     "nr": 17,
+     "einsaetze": 9,
+     "tore": 29,
+     "7m_tore": 1,
+     "7m_versuche": 1,
+     "zeitstrafen": 0,
+     "gelb": 0,
+     "rot": 0,
+     "tore_pro_spiel": 3.22
+    },
+    {
+     "name": "Lakowski, Marlene",
+     "nr": 13,
+     "einsaetze": 8,
      "tore": 27,
      "7m_tore": 0,
      "7m_versuche": 0,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 3.86
-    },
-    {
-     "name": "Lakowski, Marlene",
-     "nr": 13,
-     "einsaetze": 7,
-     "tore": 26,
-     "7m_tore": 0,
-     "7m_versuche": 0,
-     "zeitstrafen": 0,
-     "gelb": 0,
-     "rot": 0,
-     "tore_pro_spiel": 3.71
-    },
-    {
-     "name": "Feisel, Lina",
-     "nr": 17,
-     "einsaetze": 8,
-     "tore": 25,
-     "7m_tore": 0,
-     "7m_versuche": 0,
-     "zeitstrafen": 0,
-     "gelb": 0,
-     "rot": 0,
-     "tore_pro_spiel": 3.12
+     "tore_pro_spiel": 3.38
     },
     {
      "name": "Klees, Nele Elisa",
      "nr": 9,
-     "einsaetze": 6,
+     "einsaetze": 7,
      "tore": 23,
      "7m_tore": 0,
      "7m_versuche": 0,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 3.83
+     "tore_pro_spiel": 3.29
     },
     {
      "name": "Siegel, Polly Greta",
      "nr": 14,
-     "einsaetze": 8,
+     "einsaetze": 9,
      "tore": 17,
      "7m_tore": 0,
      "7m_versuche": 0,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 2.12
+     "tore_pro_spiel": 1.89
     },
     {
-     "name": "Theiß, Jule",
-     "nr": 10,
+     "name": "Lachmann, Carolin",
+     "nr": 6,
      "einsaetze": 8,
      "tore": 14,
-     "7m_tore": 0,
-     "7m_versuche": 0,
+     "7m_tore": 4,
+     "7m_versuche": 4,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
      "tore_pro_spiel": 1.75
     },
     {
-     "name": "Lachmann, Carolin",
-     "nr": 6,
-     "einsaetze": 7,
-     "tore": 13,
-     "7m_tore": 4,
-     "7m_versuche": 4,
+     "name": "Theiß, Jule",
+     "nr": 10,
+     "einsaetze": 9,
+     "tore": 14,
+     "7m_tore": 0,
+     "7m_versuche": 0,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 1.86
+     "tore_pro_spiel": 1.56
     },
     {
      "name": "Feisel, Fiona",
      "nr": 2,
-     "einsaetze": 8,
+     "einsaetze": 9,
      "tore": 10,
      "7m_tore": 0,
      "7m_versuche": 1,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 1.25
+     "tore_pro_spiel": 1.11
     },
     {
      "name": "Schreiner, Paula",
      "nr": 11,
-     "einsaetze": 6,
-     "tore": 7,
+     "einsaetze": 7,
+     "tore": 9,
      "7m_tore": 0,
      "7m_versuche": 1,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 1.17
+     "tore_pro_spiel": 1.29
     },
     {
      "name": "Weber, Lydia Sophie",
      "nr": 7,
-     "einsaetze": 6,
+     "einsaetze": 7,
      "tore": 5,
      "7m_tore": 0,
      "7m_versuche": 0,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 0.83
+     "tore_pro_spiel": 0.71
     },
     {
      "name": "Martin, Jule",
@@ -8446,7 +8448,7 @@
     {
      "name": "Behrens, Nelly",
      "nr": 33,
-     "einsaetze": 8,
+     "einsaetze": 9,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -8470,7 +8472,7 @@
     {
      "name": "Heidebrecht, Aurelia Marie",
      "nr": 1,
-     "einsaetze": 7,
+     "einsaetze": 8,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -9082,27 +9084,16 @@
     {
      "rang": 5,
      "mannschaft": "TV Hüttenberg",
-     "spiele": 6,
-     "s": 2,
+     "spiele": 7,
+     "s": 3,
      "u": 0,
      "n": 4,
-     "tore": "94:104",
-     "diff": "-10",
-     "punkte": "4:8"
+     "tore": "111:119",
+     "diff": "-8",
+     "punkte": "6:8"
     },
     {
      "rang": 6,
-     "mannschaft": "HSG Butzbach II",
-     "spiele": 6,
-     "s": 1,
-     "u": 0,
-     "n": 5,
-     "tore": "71:108",
-     "diff": "-37",
-     "punkte": "2:10"
-    },
-    {
-     "rang": 7,
      "mannschaft": "HSG Herborn/Seelbach",
      "spiele": 6,
      "s": 1,
@@ -9111,6 +9102,17 @@
      "tore": "67:108",
      "diff": "-41",
      "punkte": "2:10"
+    },
+    {
+     "rang": 7,
+     "mannschaft": "HSG Butzbach II",
+     "spiele": 7,
+     "s": 1,
+     "u": 0,
+     "n": 6,
+     "tore": "86:125",
+     "diff": "-39",
+     "punkte": "2:12"
     },
     {
      "rang": 8,
@@ -9210,9 +9212,11 @@
      "nr": "27",
      "heim": "HSG Butzbach II",
      "gast": "TV Hüttenberg",
-     "ergebnis": null,
-     "meeting": null,
-     "genehmigt": false
+     "ergebnis": "15:17",
+     "meeting": "8381884",
+     "genehmigt": false,
+     "halbzeit": "6:6",
+     "ort": "Mehrzweckhalle Kirch-/Pohlgöns"
     },
     {
      "tag": "Sa",
@@ -9296,26 +9300,26 @@
     {
      "name": "Schmitt, Lucy",
      "nr": 9,
-     "einsaetze": 5,
-     "tore": 27,
+     "einsaetze": 6,
+     "tore": 34,
      "7m_tore": 1,
-     "7m_versuche": 1,
+     "7m_versuche": 2,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 5.4
+     "tore_pro_spiel": 5.67
     },
     {
      "name": "Zörb, Lena",
      "nr": 3,
-     "einsaetze": 6,
-     "tore": 19,
+     "einsaetze": 7,
+     "tore": 21,
      "7m_tore": 1,
      "7m_versuche": 1,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 3.17
+     "tore_pro_spiel": 3.0
     },
     {
      "name": "Dölz, Sophie",
@@ -9331,27 +9335,27 @@
     },
     {
      "name": "Dietrich, Ella",
-     "nr": 18,
-     "einsaetze": 6,
-     "tore": 13,
+     "nr": 22,
+     "einsaetze": 7,
+     "tore": 14,
      "7m_tore": 0,
      "7m_versuche": 1,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 2.17
+     "tore_pro_spiel": 2.0
     },
     {
      "name": "Fundeng, Elisha Vivianna",
      "nr": 11,
-     "einsaetze": 6,
-     "tore": 4,
-     "7m_tore": 0,
-     "7m_versuche": 0,
+     "einsaetze": 7,
+     "tore": 7,
+     "7m_tore": 1,
+     "7m_versuche": 2,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 0.67
+     "tore_pro_spiel": 1.0
     },
     {
      "name": "Gandela, Vivienne Charlotte",
@@ -9368,18 +9372,42 @@
     {
      "name": "Petry, Mia",
      "nr": 8,
-     "einsaetze": 6,
+     "einsaetze": 7,
      "tore": 3,
      "7m_tore": 0,
      "7m_versuche": 0,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 0.5
+     "tore_pro_spiel": 0.43
+    },
+    {
+     "name": "Weber, Linnea Marleen",
+     "nr": 7,
+     "einsaetze": 7,
+     "tore": 3,
+     "7m_tore": 1,
+     "7m_versuche": 1,
+     "zeitstrafen": 0,
+     "gelb": 0,
+     "rot": 0,
+     "tore_pro_spiel": 0.43
     },
     {
      "name": "Kunert, Emily",
      "nr": 10,
+     "einsaetze": 6,
+     "tore": 2,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "zeitstrafen": 0,
+     "gelb": 0,
+     "rot": 0,
+     "tore_pro_spiel": 0.33
+    },
+    {
+     "name": "Mattzick, Johanna",
+     "nr": 6,
      "einsaetze": 5,
      "tore": 2,
      "7m_tore": 0,
@@ -9390,57 +9418,45 @@
      "tore_pro_spiel": 0.4
     },
     {
-     "name": "Weber, Linnea Marleen",
-     "nr": 7,
-     "einsaetze": 6,
+     "name": "Straßheim, Leni Luise",
+     "nr": 15,
+     "einsaetze": 7,
      "tore": 2,
-     "7m_tore": 1,
-     "7m_versuche": 1,
+     "7m_tore": 0,
+     "7m_versuche": 0,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 0.33
+     "tore_pro_spiel": 0.29
     },
     {
      "name": "Schmitt, Milu",
      "nr": 5,
-     "einsaetze": 6,
+     "einsaetze": 7,
      "tore": 1,
      "7m_tore": 0,
      "7m_versuche": 0,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 0.17
-    },
-    {
-     "name": "Straßheim, Leni Luise",
-     "nr": 16,
-     "einsaetze": 6,
-     "tore": 1,
-     "7m_tore": 0,
-     "7m_versuche": 0,
-     "zeitstrafen": 0,
-     "gelb": 0,
-     "rot": 0,
-     "tore_pro_spiel": 0.17
+     "tore_pro_spiel": 0.14
     },
     {
      "name": "Woki, Isabella",
-     "nr": 13,
-     "einsaetze": 6,
+     "nr": 19,
+     "einsaetze": 7,
      "tore": 1,
      "7m_tore": 0,
      "7m_versuche": 0,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 0.17
+     "tore_pro_spiel": 0.14
     },
     {
      "name": "Hanisch, Anna",
      "nr": 12,
-     "einsaetze": 5,
+     "einsaetze": 6,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -9464,7 +9480,7 @@
     {
      "name": "Labernarda, Mia",
      "nr": 1,
-     "einsaetze": 6,
+     "einsaetze": 7,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -9476,18 +9492,6 @@
     {
      "name": "Lang, Josefina Noa",
      "nr": 4,
-     "einsaetze": 3,
-     "tore": 0,
-     "7m_tore": 0,
-     "7m_versuche": 0,
-     "zeitstrafen": 0,
-     "gelb": 0,
-     "rot": 0,
-     "tore_pro_spiel": 0.0
-    },
-    {
-     "name": "Mattzick, Johanna",
-     "nr": 6,
      "einsaetze": 4,
      "tore": 0,
      "7m_tore": 0,
@@ -9883,8 +9887,8 @@
      "s": 9,
      "u": 0,
      "n": 0,
-     "tore": "56:12",
-     "diff": "+44",
+     "tore": "45:0",
+     "diff": "+45",
      "punkte": "18:0"
     },
     {
@@ -9894,8 +9898,8 @@
      "s": 7,
      "u": 0,
      "n": 2,
-     "tore": "47:21",
-     "diff": "+26",
+     "tore": "35:10",
+     "diff": "+25",
      "punkte": "14:4"
     },
     {
@@ -9905,8 +9909,8 @@
      "s": 6,
      "u": 0,
      "n": 3,
-     "tore": "47:25",
-     "diff": "+22",
+     "tore": "30:15",
+     "diff": "+15",
      "punkte": "12:6"
     },
     {
@@ -9916,8 +9920,8 @@
      "s": 5,
      "u": 1,
      "n": 3,
-     "tore": "37:34",
-     "diff": "+3",
+     "tore": "27:17",
+     "diff": "+10",
      "punkte": "11:7"
     },
     {
@@ -9927,8 +9931,8 @@
      "s": 5,
      "u": 0,
      "n": 3,
-     "tore": "31:23",
-     "diff": "+8",
+     "tore": "25:15",
+     "diff": "+10",
      "punkte": "10:6"
     },
     {
@@ -9938,8 +9942,8 @@
      "s": 4,
      "u": 1,
      "n": 4,
-     "tore": "51:43",
-     "diff": "+8",
+     "tore": "37:33",
+     "diff": "+4",
      "punkte": "9:9"
     },
     {
@@ -9949,19 +9953,19 @@
      "s": 3,
      "u": 0,
      "n": 6,
-     "tore": "23:36",
-     "diff": "-13",
+     "tore": "15:30",
+     "diff": "-15",
      "punkte": "6:12"
     },
     {
      "rang": 8,
-     "mannschaft": "HSG Linden II",
+     "mannschaft": "TSV Griedel",
      "spiele": 9,
      "s": 2,
      "u": 0,
      "n": 7,
-     "tore": "36:59",
-     "diff": "-23",
+     "tore": "10:35",
+     "diff": "-25",
      "punkte": "4:14"
     },
     {
@@ -9971,19 +9975,19 @@
      "s": 1,
      "u": 0,
      "n": 7,
-     "tore": "15:49",
-     "diff": "-34",
+     "tore": "5:35",
+     "diff": "-30",
      "punkte": "2:14"
     },
     {
      "rang": 10,
-     "mannschaft": "TSV Griedel",
+     "mannschaft": "HSG Linden II",
      "spiele": 9,
      "s": 1,
      "u": 0,
      "n": 8,
-     "tore": "14:55",
-     "diff": "-41",
+     "tore": "16:55",
+     "diff": "-39",
      "punkte": "2:16"
     }
    ],
@@ -10101,8 +10105,8 @@
      "gast": "TV Hüttenberg II",
      "ergebnis": "2:0",
      "meeting": "8382280",
-     "genehmigt": false,
-     "halbzeit": "13:3",
+     "genehmigt": true,
+     "halbzeit": "0:0",
      "ort": "Kurt-Moosdorf-Halle Echzell"
     },
     {
