@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-06T22:07+00:00",
+ "aktualisiert": "2026-12-07T17:16+00:00",
  "verein": "TV Hüttenberg",
  "titel": "Handball in Hüttenberg",
  "leitsatz": "Für alle, die in Hüttenberg Handball leben: auf der Tribüne, an der Seitenlinie und vor allem für unsere Jugend. Ihr sorgt dafür, dass in unseren Hallen jedes Wochenende Leben ist.",
@@ -306,7 +306,7 @@
      "gast": "TV Hüttenberg II",
      "ergebnis": "29:34",
      "meeting": "8256586",
-     "genehmigt": false,
+     "genehmigt": true,
      "halbzeit": "15:16",
      "ort": "Sporthalle Petterweil"
     },
@@ -1746,7 +1746,7 @@
      "gast": "TV Hüttenberg",
      "ergebnis": "29:27",
      "meeting": "8299937",
-     "genehmigt": false,
+     "genehmigt": true,
      "halbzeit": "15:12",
      "ort": "Dietrich-Bonhoeffer-Sporthalle"
     },
@@ -3581,7 +3581,7 @@
      "gast": "JSGmB Wetzlar/Niedergirmes",
      "ergebnis": "30:28",
      "meeting": "8380084",
-     "genehmigt": false,
+     "genehmigt": true,
      "halbzeit": "17:12",
      "ort": "Sporthalle Hüttenberg"
     },
@@ -5710,7 +5710,7 @@
      "gast": "HSG Gedern/Nidda",
      "ergebnis": "20:31",
      "meeting": "8380498",
-     "genehmigt": false,
+     "genehmigt": true,
      "halbzeit": "6:14",
      "ort": "Sporthalle Hüttenberg"
     },
@@ -6563,8 +6563,8 @@
      "s": 7,
      "u": 0,
      "n": 0,
-     "tore": "60:20",
-     "diff": "+40",
+     "tore": "35:0",
+     "diff": "+35",
      "punkte": "14:0"
     },
     {
@@ -6574,8 +6574,8 @@
      "s": 5,
      "u": 0,
      "n": 2,
-     "tore": "59:15",
-     "diff": "+44",
+     "tore": "25:10",
+     "diff": "+15",
      "punkte": "10:4"
     },
     {
@@ -6585,8 +6585,8 @@
      "s": 5,
      "u": 0,
      "n": 2,
-     "tore": "48:28",
-     "diff": "+20",
+     "tore": "25:10",
+     "diff": "+15",
      "punkte": "10:4"
     },
     {
@@ -6596,8 +6596,8 @@
      "s": 2,
      "u": 0,
      "n": 5,
-     "tore": "30:50",
-     "diff": "-20",
+     "tore": "10:25",
+     "diff": "-15",
      "punkte": "4:10"
     },
     {
@@ -6607,8 +6607,8 @@
      "s": 2,
      "u": 0,
      "n": 5,
-     "tore": "28:48",
-     "diff": "-20",
+     "tore": "10:25",
+     "diff": "-15",
      "punkte": "4:10"
     },
     {
@@ -6618,8 +6618,8 @@
      "s": 0,
      "u": 0,
      "n": 7,
-     "tore": "5:69",
-     "diff": "-64",
+     "tore": "0:35",
+     "diff": "-35",
      "punkte": "0:14"
     }
    ],
@@ -6711,8 +6711,8 @@
      "gast": "HSG Linden",
      "ergebnis": "2:0",
      "meeting": "8472507",
-     "genehmigt": false,
-     "halbzeit": "16:10",
+     "genehmigt": true,
+     "halbzeit": "0:0",
      "ort": "Sporthalle Hüttenberg"
     },
     {
@@ -7003,8 +7003,8 @@
      "s": 6,
      "u": 0,
      "n": 0,
-     "tore": "45:12",
-     "diff": "+33",
+     "tore": "30:0",
+     "diff": "+30",
      "punkte": "12:0"
     },
     {
@@ -7014,8 +7014,8 @@
      "s": 5,
      "u": 0,
      "n": 1,
-     "tore": "37:20",
-     "diff": "+17",
+     "tore": "25:5",
+     "diff": "+20",
      "punkte": "10:2"
     },
     {
@@ -7025,30 +7025,30 @@
      "s": 4,
      "u": 0,
      "n": 2,
-     "tore": "38:27",
-     "diff": "+11",
+     "tore": "20:10",
+     "diff": "+10",
      "punkte": "8:4"
     },
     {
      "rang": 4,
-     "mannschaft": "HSG Lumdatal",
-     "spiele": 6,
-     "s": 2,
-     "u": 1,
-     "n": 3,
-     "tore": "32:31",
-     "diff": "+1",
-     "punkte": "5:7"
-    },
-    {
-     "rang": 5,
      "mannschaft": "TV Hüttenberg II",
      "spiele": 6,
      "s": 2,
      "u": 1,
      "n": 3,
-     "tore": "28:34",
-     "diff": "-6",
+     "tore": "11:16",
+     "diff": "-5",
+     "punkte": "5:7"
+    },
+    {
+     "rang": 5,
+     "mannschaft": "HSG Lumdatal",
+     "spiele": 6,
+     "s": 2,
+     "u": 1,
+     "n": 3,
+     "tore": "11:16",
+     "diff": "-5",
      "punkte": "5:7"
     },
     {
@@ -7069,8 +7069,8 @@
      "s": 0,
      "u": 0,
      "n": 6,
-     "tore": "15:51",
-     "diff": "-36",
+     "tore": "0:30",
+     "diff": "-30",
      "punkte": "0:12"
     }
    ],
@@ -7149,8 +7149,8 @@
      "gast": "TV Homberg",
      "ergebnis": "0:2",
      "meeting": "8380991",
-     "genehmigt": false,
-     "halbzeit": "5:11",
+     "genehmigt": true,
+     "halbzeit": "0:0",
      "ort": "Sporthalle Hüttenberg"
     },
     {
@@ -8283,7 +8283,7 @@
      "gast": "JSGwB Niedergirmes/Aßlar",
      "ergebnis": "33:15",
      "meeting": "8381428",
-     "genehmigt": false,
+     "genehmigt": true,
      "halbzeit": "15:7",
      "ort": "Sporthalle Hüttenberg"
     },
@@ -8830,7 +8830,7 @@
      "gast": "HSG Hungen/Lich II",
      "ergebnis": "20:34",
      "meeting": "8381596",
-     "genehmigt": false,
+     "genehmigt": true,
      "halbzeit": "7:17",
      "ort": "Sporthalle Hüttenberg"
     },
