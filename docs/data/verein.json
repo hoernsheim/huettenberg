@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07T17:16+00:00",
+ "aktualisiert": "2026-12-11T22:22+00:00",
  "verein": "TV Hüttenberg",
  "titel": "Handball in Hüttenberg",
  "leitsatz": "Für alle, die in Hüttenberg Handball leben: auf der Tribüne, an der Seitenlinie und vor allem für unsere Jugend. Ihr sorgt dafür, dass in unseren Hallen jedes Wochenende Leben ist.",
@@ -742,13 +742,13 @@
     {
      "rang": 4,
      "mannschaft": "MSG Lang-Göns/Kleenheim",
-     "spiele": 12,
+     "spiele": 13,
      "s": 8,
      "u": 1,
-     "n": 3,
-     "tore": "397:353",
-     "diff": "+44",
-     "punkte": "17:7"
+     "n": 4,
+     "tore": "424:384",
+     "diff": "+40",
+     "punkte": "17:9"
     },
     {
      "rang": 5,
@@ -818,6 +818,17 @@
     },
     {
      "rang": 11,
+     "mannschaft": "HSG Wettenberg II",
+     "spiele": 13,
+     "s": 4,
+     "u": 1,
+     "n": 8,
+     "tore": "373:398",
+     "diff": "-25",
+     "punkte": "9:17"
+    },
+    {
+     "rang": 12,
      "mannschaft": "HSG Mörlen",
      "spiele": 11,
      "s": 3,
@@ -826,17 +837,6 @@
      "tore": "343:355",
      "diff": "-12",
      "punkte": "7:15"
-    },
-    {
-     "rang": 12,
-     "mannschaft": "HSG Wettenberg II",
-     "spiele": 12,
-     "s": 3,
-     "u": 1,
-     "n": 8,
-     "tore": "342:371",
-     "diff": "-29",
-     "punkte": "7:17"
     },
     {
      "rang": 13,
@@ -2376,17 +2376,6 @@
     },
     {
      "tag": "Sa",
-     "datum": "12.12.2026",
-     "zeit": "17:00",
-     "nr": "66",
-     "heim": "FSG Gettenau/Florstadt",
-     "gast": "TV Hüttenberg II",
-     "ergebnis": null,
-     "meeting": null,
-     "genehmigt": false
-    },
-    {
-     "tag": "Sa",
      "datum": "23.01.2027",
      "zeit": "16:00",
      "nr": "72",
@@ -2491,6 +2480,17 @@
      "nr": "132",
      "heim": "TV Hüttenberg II",
      "gast": "FSG Gettenau/Florstadt",
+     "ergebnis": null,
+     "meeting": null,
+     "genehmigt": false
+    },
+    {
+     "tag": "Mi",
+     "datum": "30.06.2027",
+     "zeit": "00:00",
+     "nr": "66",
+     "heim": "FSG Gettenau/Florstadt",
+     "gast": "TV Hüttenberg II",
      "ergebnis": null,
      "meeting": null,
      "genehmigt": false
@@ -2869,6 +2869,17 @@
     },
     {
      "rang": 2,
+     "mannschaft": "GSV Eintr. Baunatal",
+     "spiele": 8,
+     "s": 5,
+     "u": 0,
+     "n": 3,
+     "tore": "184:178",
+     "diff": "+6",
+     "punkte": "10:6"
+    },
+    {
+     "rang": 3,
      "mannschaft": "HSG Rodgau/N.-Roden II",
      "spiele": 7,
      "s": 4,
@@ -2877,17 +2888,6 @@
      "tore": "182:185",
      "diff": "-3",
      "punkte": "9:5"
-    },
-    {
-     "rang": 3,
-     "mannschaft": "GSV Eintr. Baunatal",
-     "spiele": 7,
-     "s": 4,
-     "u": 0,
-     "n": 3,
-     "tore": "184:178",
-     "diff": "+6",
-     "punkte": "8:6"
     },
     {
      "rang": 4,
@@ -2913,6 +2913,17 @@
     },
     {
      "rang": 6,
+     "mannschaft": "TSV Pfungstadt II",
+     "spiele": 7,
+     "s": 2,
+     "u": 1,
+     "n": 4,
+     "tore": "187:189",
+     "diff": "-2",
+     "punkte": "5:9"
+    },
+    {
+     "rang": 7,
      "mannschaft": "TSG Münster II",
      "spiele": 7,
      "s": 2,
@@ -2923,26 +2934,15 @@
      "punkte": "4:10"
     },
     {
-     "rang": 7,
-     "mannschaft": "TSV Pfungstadt II",
-     "spiele": 6,
-     "s": 1,
-     "u": 1,
-     "n": 4,
-     "tore": "154:167",
-     "diff": "-13",
-     "punkte": "3:9"
-    },
-    {
      "rang": 8,
      "mannschaft": "HSG Hanau",
-     "spiele": 6,
+     "spiele": 8,
      "s": 0,
      "u": 0,
-     "n": 6,
-     "tore": "134:161",
-     "diff": "-27",
-     "punkte": "0:12"
+     "n": 8,
+     "tore": "156:194",
+     "diff": "-38",
+     "punkte": "0:16"
     }
    ],
    "spiele": [
@@ -3038,9 +3038,9 @@
      "ort": "Sporthalle Hüttenberg"
     },
     {
-     "tag": "Sa",
-     "datum": "12.12.2026",
-     "zeit": "16:00",
+     "tag": "Mo",
+     "datum": "21.12.2026",
+     "zeit": "18:50",
      "nr": "30",
      "heim": "TV Hüttenberg",
      "gast": "HSG Rodgau/N.-Roden II",
@@ -5199,7 +5199,7 @@
      "gast": "TV Hüttenberg III",
      "ergebnis": "31:41",
      "meeting": "8380365",
-     "genehmigt": false,
+     "genehmigt": true,
      "halbzeit": "12:17",
      "ort": "Turnhalle Södel"
     },
@@ -6115,6 +6115,17 @@
     },
     {
      "rang": 4,
+     "mannschaft": "HSG Gedern/Nidda II",
+     "spiele": 7,
+     "s": 3,
+     "u": 1,
+     "n": 3,
+     "tore": "113:111",
+     "diff": "+2",
+     "punkte": "7:7"
+    },
+    {
+     "rang": 5,
      "mannschaft": "HSG Kleenh.-Langg.",
      "spiele": 6,
      "s": 3,
@@ -6123,17 +6134,6 @@
      "tore": "149:129",
      "diff": "+20",
      "punkte": "6:6"
-    },
-    {
-     "rang": 5,
-     "mannschaft": "HSG Gedern/Nidda II",
-     "spiele": 6,
-     "s": 2,
-     "u": 1,
-     "n": 3,
-     "tore": "113:111",
-     "diff": "+2",
-     "punkte": "5:7"
     },
     {
      "rang": 6,
@@ -6149,13 +6149,13 @@
     {
      "rang": 7,
      "mannschaft": "JSGmD Florstadt/Gettenau II",
-     "spiele": 6,
+     "spiele": 7,
      "s": 0,
      "u": 0,
-     "n": 6,
+     "n": 7,
      "tore": "75:201",
      "diff": "-126",
-     "punkte": "0:12"
+     "punkte": "0:14"
     }
    ],
    "spiele": [
@@ -6233,7 +6233,7 @@
      "gast": "HSG Mörlen II",
      "ergebnis": "32:21",
      "meeting": "8380688",
-     "genehmigt": false,
+     "genehmigt": true,
      "halbzeit": "12:7",
      "ort": "Sporthalle Hüttenberg"
     },
@@ -8616,6 +8616,17 @@
     },
     {
      "rang": 3,
+     "mannschaft": "TV Homberg",
+     "spiele": 9,
+     "s": 7,
+     "u": 0,
+     "n": 2,
+     "tore": "226:182",
+     "diff": "+44",
+     "punkte": "14:4"
+    },
+    {
+     "rang": 4,
      "mannschaft": "HSG Linden",
      "spiele": 10,
      "s": 7,
@@ -8624,17 +8635,6 @@
      "tore": "289:224",
      "diff": "+65",
      "punkte": "14:6"
-    },
-    {
-     "rang": 4,
-     "mannschaft": "TV Homberg",
-     "spiele": 8,
-     "s": 6,
-     "u": 0,
-     "n": 2,
-     "tore": "226:182",
-     "diff": "+44",
-     "punkte": "12:4"
     },
     {
      "rang": 5,
@@ -8650,13 +8650,13 @@
     {
      "rang": 6,
      "mannschaft": "TV Hüttenberg",
-     "spiele": 10,
+     "spiele": 11,
      "s": 5,
      "u": 0,
-     "n": 5,
+     "n": 6,
      "tore": "248:240",
      "diff": "+8",
-     "punkte": "10:10"
+     "punkte": "10:12"
     },
     {
      "rang": 7,
@@ -8843,7 +8843,7 @@
      "gast": "TV Hüttenberg",
      "ergebnis": null,
      "meeting": null,
-     "genehmigt": false
+     "genehmigt": true
     },
     {
      "tag": "Mo",
@@ -9316,7 +9316,7 @@
      "gast": "TV Hüttenberg",
      "ergebnis": "15:17",
      "meeting": "8381884",
-     "genehmigt": false,
+     "genehmigt": true,
      "halbzeit": "6:6",
      "ort": "Mehrzweckhalle Kirch-/Pohlgöns"
     },
@@ -9629,12 +9629,12 @@
      "rang": 2,
      "mannschaft": "HSG Hungen/Lich",
      "spiele": 6,
-     "s": 4,
+     "s": 5,
      "u": 0,
-     "n": 2,
-     "tore": "31:17",
-     "diff": "+14",
-     "punkte": "8:4"
+     "n": 1,
+     "tore": "25:5",
+     "diff": "+20",
+     "punkte": "10:2"
     },
     {
      "rang": 3,
@@ -9643,8 +9643,8 @@
      "s": 3,
      "u": 0,
      "n": 3,
-     "tore": "28:22",
-     "diff": "+6",
+     "tore": "15:15",
+     "diff": "0",
      "punkte": "6:6"
     },
     {
@@ -9654,20 +9654,20 @@
      "s": 3,
      "u": 0,
      "n": 3,
-     "tore": "30:28",
-     "diff": "+2",
+     "tore": "15:15",
+     "diff": "0",
      "punkte": "6:6"
     },
     {
      "rang": 5,
      "mannschaft": "TG Friedberg",
      "spiele": 6,
-     "s": 3,
+     "s": 2,
      "u": 0,
-     "n": 3,
-     "tore": "22:26",
-     "diff": "-4",
-     "punkte": "6:6"
+     "n": 4,
+     "tore": "10:20",
+     "diff": "-10",
+     "punkte": "4:8"
     },
     {
      "rang": 6,
@@ -9676,8 +9676,8 @@
      "s": 2,
      "u": 0,
      "n": 4,
-     "tore": "23:35",
-     "diff": "-12",
+     "tore": "10:20",
+     "diff": "-10",
      "punkte": "4:8"
     },
     {
@@ -9687,8 +9687,8 @@
      "s": 0,
      "u": 0,
      "n": 6,
-     "tore": "7:43",
-     "diff": "-36",
+     "tore": "0:30",
+     "diff": "-30",
      "punkte": "0:12"
     }
    ],
@@ -9989,30 +9989,30 @@
      "s": 9,
      "u": 0,
      "n": 1,
-     "tore": "55:19",
-     "diff": "+36",
+     "tore": "45:5",
+     "diff": "+40",
      "punkte": "18:2"
     },
     {
      "rang": 2,
-     "mannschaft": "wJSG Florstadt/Gettenau",
-     "spiele": 10,
-     "s": 7,
-     "u": 0,
-     "n": 3,
-     "tore": "49:25",
-     "diff": "+24",
-     "punkte": "14:6"
-    },
-    {
-     "rang": 3,
      "mannschaft": "HSG Wettertal",
      "spiele": 10,
      "s": 7,
      "u": 0,
      "n": 3,
-     "tore": "47:26",
-     "diff": "+21",
+     "tore": "35:15",
+     "diff": "+20",
+     "punkte": "14:6"
+    },
+    {
+     "rang": 3,
+     "mannschaft": "wJSG Florstadt/Gettenau",
+     "spiele": 10,
+     "s": 7,
+     "u": 0,
+     "n": 3,
+     "tore": "35:15",
+     "diff": "+20",
      "punkte": "14:6"
     },
     {
@@ -10022,8 +10022,8 @@
      "s": 6,
      "u": 1,
      "n": 3,
-     "tore": "53:25",
-     "diff": "+28",
+     "tore": "32:17",
+     "diff": "+15",
      "punkte": "13:7"
     },
     {
@@ -10033,8 +10033,8 @@
      "s": 6,
      "u": 0,
      "n": 3,
-     "tore": "41:27",
-     "diff": "+14",
+     "tore": "30:15",
+     "diff": "+15",
      "punkte": "12:6"
     },
     {
@@ -10044,8 +10044,8 @@
      "s": 5,
      "u": 1,
      "n": 4,
-     "tore": "60:40",
-     "diff": "+20",
+     "tore": "42:33",
+     "diff": "+9",
      "punkte": "11:9"
     },
     {
@@ -10055,8 +10055,8 @@
      "s": 4,
      "u": 0,
      "n": 6,
-     "tore": "30:39",
-     "diff": "-9",
+     "tore": "20:30",
+     "diff": "-10",
      "punkte": "8:12"
     },
     {
@@ -10066,8 +10066,8 @@
      "s": 2,
      "u": 0,
      "n": 8,
-     "tore": "18:61",
-     "diff": "-43",
+     "tore": "10:40",
+     "diff": "-30",
      "punkte": "4:16"
     },
     {
@@ -10077,8 +10077,8 @@
      "s": 1,
      "u": 0,
      "n": 8,
-     "tore": "14:50",
-     "diff": "-36",
+     "tore": "5:40",
+     "diff": "-35",
      "punkte": "2:16"
     },
     {
@@ -10088,8 +10088,8 @@
      "s": 1,
      "u": 0,
      "n": 9,
-     "tore": "23:78",
-     "diff": "-55",
+     "tore": "16:60",
+     "diff": "-44",
      "punkte": "2:18"
     }
    ],
@@ -10220,8 +10220,8 @@
      "gast": "TV Hüttenberg II",
      "ergebnis": "0:2",
      "meeting": "8382285",
-     "genehmigt": false,
-     "halbzeit": "3:12",
+     "genehmigt": true,
+     "halbzeit": "0:0",
      "ort": "August-Storch-Halle Butzbach"
     },
     {
