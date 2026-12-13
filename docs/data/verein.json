@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-12T23:15+00:00",
+ "aktualisiert": "2026-12-13T22:30+00:00",
  "verein": "TV Hüttenberg",
  "titel": "Handball in Hüttenberg",
  "leitsatz": "Für alle, die in Hüttenberg Handball leben: auf der Tribüne, an der Seitenlinie und vor allem für unsere Jugend. Ihr sorgt dafür, dass in unseren Hallen jedes Wochenende Leben ist.",
@@ -2140,13 +2140,13 @@
     {
      "rang": 2,
      "mannschaft": "HSG Marburg",
-     "spiele": 9,
-     "s": 7,
+     "spiele": 10,
+     "s": 8,
      "u": 1,
      "n": 1,
-     "tore": "298:252",
-     "diff": "+46",
-     "punkte": "15:3"
+     "tore": "330:281",
+     "diff": "+49",
+     "punkte": "17:3"
     },
     {
      "rang": 3,
@@ -2162,13 +2162,13 @@
     {
      "rang": 4,
      "mannschaft": "TSG Leihgestern II",
-     "spiele": 8,
-     "s": 5,
+     "spiele": 9,
+     "s": 6,
      "u": 0,
      "n": 3,
-     "tore": "226:214",
-     "diff": "+12",
-     "punkte": "10:6"
+     "tore": "260:237",
+     "diff": "+23",
+     "punkte": "12:6"
     },
     {
      "rang": 5,
@@ -2217,13 +2217,13 @@
     {
      "rang": 9,
      "mannschaft": "HSG Grünberg/Mücke",
-     "spiele": 8,
+     "spiele": 9,
      "s": 2,
      "u": 1,
-     "n": 5,
-     "tore": "207:255",
-     "diff": "-48",
-     "punkte": "5:11"
+     "n": 6,
+     "tore": "230:289",
+     "diff": "-59",
+     "punkte": "5:13"
     },
     {
      "rang": 10,
@@ -2239,13 +2239,13 @@
     {
      "rang": 11,
      "mannschaft": "HSG Kleenh.-Langg. II",
-     "spiele": 9,
+     "spiele": 10,
      "s": 0,
      "u": 0,
-     "n": 9,
-     "tore": "190:302",
-     "diff": "-112",
-     "punkte": "0:18"
+     "n": 10,
+     "tore": "219:334",
+     "diff": "-115",
+     "punkte": "0:20"
     },
     {
      "rang": 12,
@@ -2873,16 +2873,27 @@
     {
      "rang": 1,
      "mannschaft": "HLG Babenhausen Hainburg",
-     "spiele": 7,
-     "s": 7,
+     "spiele": 8,
+     "s": 8,
      "u": 0,
      "n": 0,
-     "tore": "209:161",
-     "diff": "+48",
-     "punkte": "14:0"
+     "tore": "245:187",
+     "diff": "+58",
+     "punkte": "16:0"
     },
     {
      "rang": 2,
+     "mannschaft": "HSG Dotzheim/Schierstein",
+     "spiele": 8,
+     "s": 5,
+     "u": 0,
+     "n": 3,
+     "tore": "229:215",
+     "diff": "+14",
+     "punkte": "10:6"
+    },
+    {
+     "rang": 3,
      "mannschaft": "GSV Eintr. Baunatal",
      "spiele": 8,
      "s": 5,
@@ -2893,7 +2904,7 @@
      "punkte": "10:6"
     },
     {
-     "rang": 3,
+     "rang": 4,
      "mannschaft": "HSG Rodgau/N.-Roden II",
      "spiele": 7,
      "s": 4,
@@ -2902,17 +2913,6 @@
      "tore": "182:185",
      "diff": "-3",
      "punkte": "9:5"
-    },
-    {
-     "rang": 4,
-     "mannschaft": "HSG Dotzheim/Schierstein",
-     "spiele": 7,
-     "s": 4,
-     "u": 0,
-     "n": 3,
-     "tore": "194:189",
-     "diff": "+5",
-     "punkte": "8:6"
     },
     {
      "rang": 5,
@@ -2928,24 +2928,24 @@
     {
      "rang": 6,
      "mannschaft": "TSV Pfungstadt II",
-     "spiele": 7,
+     "spiele": 8,
      "s": 2,
      "u": 1,
-     "n": 4,
-     "tore": "187:189",
-     "diff": "-2",
-     "punkte": "5:9"
+     "n": 5,
+     "tore": "213:225",
+     "diff": "-12",
+     "punkte": "5:11"
     },
     {
      "rang": 7,
      "mannschaft": "TSG Münster II",
-     "spiele": 7,
+     "spiele": 8,
      "s": 2,
      "u": 0,
-     "n": 5,
-     "tore": "189:208",
-     "diff": "-19",
-     "punkte": "4:10"
+     "n": 6,
+     "tore": "215:243",
+     "diff": "-28",
+     "punkte": "4:12"
     },
     {
      "rang": 8,
@@ -3371,13 +3371,13 @@
     {
      "rang": 2,
      "mannschaft": "HSG Pohlheim",
-     "spiele": 10,
-     "s": 9,
+     "spiele": 11,
+     "s": 10,
      "u": 0,
      "n": 1,
-     "tore": "384:230",
-     "diff": "+154",
-     "punkte": "18:2"
+     "tore": "428:256",
+     "diff": "+172",
+     "punkte": "20:2"
     },
     {
      "rang": 3,
@@ -3403,17 +3403,6 @@
     },
     {
      "rang": 5,
-     "mannschaft": "JSGmB Wetzlar/Niedergirmes",
-     "spiele": 10,
-     "s": 5,
-     "u": 0,
-     "n": 5,
-     "tore": "358:369",
-     "diff": "-11",
-     "punkte": "10:10"
-    },
-    {
-     "rang": 6,
      "mannschaft": "HSG Mörlen",
      "spiele": 11,
      "s": 5,
@@ -3421,6 +3410,17 @@
      "n": 6,
      "tore": "308:329",
      "diff": "-21",
+     "punkte": "10:12"
+    },
+    {
+     "rang": 6,
+     "mannschaft": "JSGmB Wetzlar/Niedergirmes",
+     "spiele": 11,
+     "s": 5,
+     "u": 0,
+     "n": 6,
+     "tore": "384:413",
+     "diff": "-29",
      "punkte": "10:12"
     },
     {
@@ -3608,7 +3608,7 @@
      "gast": "TV Hüttenberg II",
      "ergebnis": "28:32",
      "meeting": "8380122",
-     "genehmigt": false,
+     "genehmigt": true,
      "halbzeit": "14:15",
      "ort": "Frauenwaldhalle Nieder-Mörlen"
     },
@@ -3943,6 +3943,17 @@
     },
     {
      "rang": 2,
+     "mannschaft": "mJSG Melsungen/Körle/Guxhagen",
+     "spiele": 9,
+     "s": 7,
+     "u": 0,
+     "n": 2,
+     "tore": "242:171",
+     "diff": "+71",
+     "punkte": "14:4"
+    },
+    {
+     "rang": 3,
      "mannschaft": "GSV Eintr. Baunatal",
      "spiele": 10,
      "s": 7,
@@ -3953,26 +3964,15 @@
      "punkte": "14:6"
     },
     {
-     "rang": 3,
-     "mannschaft": "mJSG Melsungen/Körle/Guxhagen",
-     "spiele": 8,
-     "s": 6,
-     "u": 0,
-     "n": 2,
-     "tore": "220:155",
-     "diff": "+65",
-     "punkte": "12:4"
-    },
-    {
      "rang": 4,
      "mannschaft": "SG Wehrh./Obernh.",
-     "spiele": 9,
+     "spiele": 10,
      "s": 6,
      "u": 0,
-     "n": 3,
-     "tore": "257:181",
-     "diff": "+76",
-     "punkte": "12:6"
+     "n": 4,
+     "tore": "273:203",
+     "diff": "+70",
+     "punkte": "12:8"
     },
     {
      "rang": 5,
@@ -3988,13 +3988,13 @@
     {
      "rang": 6,
      "mannschaft": "HSG Dutenh./Münchholzh.",
-     "spiele": 10,
-     "s": 3,
+     "spiele": 11,
+     "s": 4,
      "u": 0,
      "n": 7,
-     "tore": "207:240",
-     "diff": "-33",
-     "punkte": "6:14"
+     "tore": "242:259",
+     "diff": "-17",
+     "punkte": "8:14"
     },
     {
      "rang": 7,
@@ -4010,13 +4010,13 @@
     {
      "rang": 8,
      "mannschaft": "SG Bruchköbel",
-     "spiele": 9,
+     "spiele": 10,
      "s": 0,
      "u": 0,
-     "n": 9,
-     "tore": "147:320",
-     "diff": "-173",
-     "punkte": "0:18"
+     "n": 10,
+     "tore": "166:355",
+     "diff": "-189",
+     "punkte": "0:20"
     }
    ],
    "spiele": [
@@ -4422,68 +4422,68 @@
     {
      "rang": 3,
      "mannschaft": "mJSG Heuchelheim/Bieber",
-     "spiele": 10,
-     "s": 7,
+     "spiele": 11,
+     "s": 8,
      "u": 0,
      "n": 3,
-     "tore": "339:254",
-     "diff": "+85",
-     "punkte": "14:6"
+     "tore": "384:286",
+     "diff": "+98",
+     "punkte": "16:6"
     },
     {
      "rang": 4,
      "mannschaft": "HSG Wettertal",
-     "spiele": 10,
-     "s": 7,
+     "spiele": 11,
+     "s": 8,
      "u": 0,
      "n": 3,
-     "tore": "304:254",
-     "diff": "+50",
-     "punkte": "14:6"
+     "tore": "340:285",
+     "diff": "+55",
+     "punkte": "16:6"
     },
     {
      "rang": 5,
-     "mannschaft": "HSG Hungen/Lich",
-     "spiele": 10,
+     "mannschaft": "HSG Grünberg/Mücke",
+     "spiele": 11,
      "s": 5,
      "u": 0,
-     "n": 5,
-     "tore": "316:360",
-     "diff": "-44",
-     "punkte": "10:10"
+     "n": 6,
+     "tore": "329:349",
+     "diff": "-20",
+     "punkte": "10:12"
     },
     {
      "rang": 6,
-     "mannschaft": "HSG Grünberg/Mücke",
-     "spiele": 10,
-     "s": 4,
+     "mannschaft": "HSG Hungen/Lich",
+     "spiele": 11,
+     "s": 5,
      "u": 0,
      "n": 6,
-     "tore": "291:314",
-     "diff": "-23",
-     "punkte": "8:12"
+     "tore": "351:398",
+     "diff": "-47",
+     "punkte": "10:12"
     },
     {
      "rang": 7,
      "mannschaft": "HSG Mörlen",
-     "spiele": 10,
+     "spiele": 11,
      "s": 4,
      "u": 0,
-     "n": 6,
-     "tore": "286:357",
-     "diff": "-71",
-     "punkte": "8:12"
+     "n": 7,
+     "tore": "318:402",
+     "diff": "-84",
+     "punkte": "8:14"
     },
     {
      "rang": 8,
      "mannschaft": "HSG Kleenh.-Langg.",
-     "spiele": 10,
+     "spiele": 11,
      "s": 2,
      "u": 1,
-     "n": 7,
-     "tore": "278:306",
-     "diff": "-28",
-     "punkte": "5:15"
+     "n": 8,
+     "tore": "309:342",
+     "diff": "-33",
+     "punkte": "5:17"
     },
     {
      "rang": 9,
@@ -4648,7 +4648,7 @@
      "gast": "TV Hüttenberg II",
      "ergebnis": "34:32",
      "meeting": "8380282",
-     "genehmigt": false,
+     "genehmigt": true,
      "halbzeit": "14:18",
      "ort": "Heinrich-Weber-Halle"
     },
@@ -5019,6 +5019,17 @@
     },
     {
      "rang": 2,
+     "mannschaft": "TSV Södel",
+     "spiele": 10,
+     "s": 8,
+     "u": 1,
+     "n": 1,
+     "tore": "267:229",
+     "diff": "+38",
+     "punkte": "17:3"
+    },
+    {
+     "rang": 3,
      "mannschaft": "HSG Marburg",
      "spiele": 10,
      "s": 7,
@@ -5029,18 +5040,18 @@
      "punkte": "16:4"
     },
     {
-     "rang": 3,
-     "mannschaft": "TSV Södel",
+     "rang": 4,
+     "mannschaft": "HSG Herborn/Seelbach",
      "spiele": 9,
-     "s": 7,
-     "u": 1,
-     "n": 1,
-     "tore": "238:202",
-     "diff": "+36",
-     "punkte": "15:3"
+     "s": 5,
+     "u": 0,
+     "n": 4,
+     "tore": "312:309",
+     "diff": "+3",
+     "punkte": "10:8"
     },
     {
-     "rang": 4,
+     "rang": 5,
      "mannschaft": "JSGmC Florstadt/Friedberg",
      "spiele": 10,
      "s": 4,
@@ -5049,17 +5060,6 @@
      "tore": "298:291",
      "diff": "+7",
      "punkte": "9:11"
-    },
-    {
-     "rang": 5,
-     "mannschaft": "HSG Herborn/Seelbach",
-     "spiele": 8,
-     "s": 4,
-     "u": 0,
-     "n": 4,
-     "tore": "273:276",
-     "diff": "-3",
-     "punkte": "8:8"
     },
     {
      "rang": 6,
@@ -5075,24 +5075,24 @@
     {
      "rang": 7,
      "mannschaft": "HSG Pohlheim II",
-     "spiele": 9,
+     "spiele": 10,
      "s": 2,
      "u": 2,
-     "n": 5,
-     "tore": "216:268",
-     "diff": "-52",
-     "punkte": "6:12"
+     "n": 6,
+     "tore": "249:307",
+     "diff": "-58",
+     "punkte": "6:14"
     },
     {
      "rang": 8,
      "mannschaft": "TSV Griedel",
-     "spiele": 9,
+     "spiele": 10,
      "s": 2,
      "u": 0,
-     "n": 7,
-     "tore": "236:258",
-     "diff": "-22",
-     "punkte": "4:14"
+     "n": 8,
+     "tore": "263:287",
+     "diff": "-24",
+     "punkte": "4:16"
     },
     {
      "rang": 9,
@@ -5580,17 +5580,28 @@
     },
     {
      "rang": 2,
-     "mannschaft": "HSG Dutenh./Münchholzh.",
-     "spiele": 7,
+     "mannschaft": "mJSG Heuchelheim/Bieber",
+     "spiele": 8,
      "s": 6,
      "u": 0,
-     "n": 1,
-     "tore": "201:151",
-     "diff": "+50",
-     "punkte": "12:2"
+     "n": 2,
+     "tore": "270:210",
+     "diff": "+60",
+     "punkte": "12:4"
     },
     {
      "rang": 3,
+     "mannschaft": "HSG Dutenh./Münchholzh.",
+     "spiele": 8,
+     "s": 6,
+     "u": 0,
+     "n": 2,
+     "tore": "224:178",
+     "diff": "+46",
+     "punkte": "12:4"
+    },
+    {
+     "rang": 4,
      "mannschaft": "HSG Pohlheim",
      "spiele": 8,
      "s": 6,
@@ -5601,26 +5612,15 @@
      "punkte": "12:4"
     },
     {
-     "rang": 4,
-     "mannschaft": "mJSG Heuchelheim/Bieber",
-     "spiele": 7,
-     "s": 5,
-     "u": 0,
-     "n": 2,
-     "tore": "243:187",
-     "diff": "+56",
-     "punkte": "10:4"
-    },
-    {
      "rang": 5,
      "mannschaft": "TV Hüttenberg",
-     "spiele": 7,
-     "s": 3,
+     "spiele": 8,
+     "s": 4,
      "u": 0,
      "n": 4,
-     "tore": "182:184",
-     "diff": "-2",
-     "punkte": "6:8"
+     "tore": "221:204",
+     "diff": "+17",
+     "punkte": "8:8"
     },
     {
      "rang": 6,
@@ -5636,13 +5636,13 @@
     {
      "rang": 7,
      "mannschaft": "JSGmD Florstadt/Gettenau",
-     "spiele": 7,
+     "spiele": 8,
      "s": 1,
      "u": 0,
-     "n": 6,
-     "tore": "142:249",
-     "diff": "-107",
-     "punkte": "2:12"
+     "n": 7,
+     "tore": "162:288",
+     "diff": "-126",
+     "punkte": "2:14"
     },
     {
      "rang": 8,
@@ -5755,9 +5755,11 @@
      "nr": "29",
      "heim": "TV Hüttenberg",
      "gast": "JSGmD Florstadt/Gettenau",
-     "ergebnis": null,
-     "meeting": null,
-     "genehmigt": false
+     "ergebnis": "39:20",
+     "meeting": "8380502",
+     "genehmigt": true,
+     "halbzeit": "20:13",
+     "ort": "Sporthalle Hüttenberg"
     },
     {
      "tag": "So",
@@ -5828,22 +5830,10 @@
    ],
    "spieler": [
     {
-     "name": "Jezewski, Aaron",
-     "nr": 10,
-     "einsaetze": 5,
-     "tore": 35,
-     "7m_tore": 7,
-     "7m_versuche": 11,
-     "zeitstrafen": 0,
-     "gelb": 0,
-     "rot": 0,
-     "tore_pro_spiel": 7.0
-    },
-    {
      "name": "Nenad, Lazar",
      "nr": 13,
-     "einsaetze": 7,
-     "tore": 35,
+     "einsaetze": 8,
+     "tore": 40,
      "7m_tore": 1,
      "7m_versuche": 2,
      "zeitstrafen": 0,
@@ -5852,112 +5842,136 @@
      "tore_pro_spiel": 5.0
     },
     {
+     "name": "Jezewski, Aaron",
+     "nr": 10,
+     "einsaetze": 6,
+     "tore": 39,
+     "7m_tore": 7,
+     "7m_versuche": 11,
+     "zeitstrafen": 0,
+     "gelb": 0,
+     "rot": 0,
+     "tore_pro_spiel": 6.5
+    },
+    {
      "name": "Paul, Jonah Nathaniel",
      "nr": 9,
-     "einsaetze": 6,
-     "tore": 33,
+     "einsaetze": 7,
+     "tore": 37,
      "7m_tore": 1,
      "7m_versuche": 1,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 5.5
+     "tore_pro_spiel": 5.29
     },
     {
      "name": "Kneer, Gregor",
      "nr": 4,
-     "einsaetze": 7,
-     "tore": 18,
+     "einsaetze": 8,
+     "tore": 22,
      "7m_tore": 0,
      "7m_versuche": 0,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 2.57
+     "tore_pro_spiel": 2.75
     },
     {
      "name": "König, Tom",
-     "nr": 17,
-     "einsaetze": 4,
-     "tore": 16,
+     "nr": 15,
+     "einsaetze": 5,
+     "tore": 18,
      "7m_tore": 1,
      "7m_versuche": 2,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 4.0
+     "tore_pro_spiel": 3.6
     },
     {
      "name": "Heidebrecht, Calvin Josia",
      "nr": 7,
-     "einsaetze": 6,
-     "tore": 13,
-     "7m_tore": 0,
-     "7m_versuche": 0,
-     "zeitstrafen": 0,
-     "gelb": 0,
-     "rot": 0,
-     "tore_pro_spiel": 2.17
-    },
-    {
-     "name": "Sattler, Luis",
-     "nr": 3,
      "einsaetze": 7,
-     "tore": 8,
+     "tore": 15,
      "7m_tore": 0,
      "7m_versuche": 0,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 1.14
+     "tore_pro_spiel": 2.14
     },
     {
      "name": "Doerfer, Moritz Alfred",
      "nr": 5,
-     "einsaetze": 3,
-     "tore": 7,
+     "einsaetze": 4,
+     "tore": 10,
      "7m_tore": 0,
      "7m_versuche": 0,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 2.33
+     "tore_pro_spiel": 2.5
     },
     {
-     "name": "Gomer, Nathan Milan",
-     "nr": 16,
-     "einsaetze": 6,
-     "tore": 7,
+     "name": "Sattler, Luis",
+     "nr": 3,
+     "einsaetze": 8,
+     "tore": 10,
      "7m_tore": 0,
      "7m_versuche": 0,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 1.17
+     "tore_pro_spiel": 1.25
     },
     {
      "name": "Traughber, Lucas Patrick",
      "nr": 11,
-     "einsaetze": 4,
-     "tore": 3,
+     "einsaetze": 5,
+     "tore": 10,
      "7m_tore": 0,
      "7m_versuche": 0,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 0.75
+     "tore_pro_spiel": 2.0
+    },
+    {
+     "name": "Gomer, Nathan Milan",
+     "nr": 6,
+     "einsaetze": 7,
+     "tore": 9,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "zeitstrafen": 0,
+     "gelb": 0,
+     "rot": 0,
+     "tore_pro_spiel": 1.29
+    },
+    {
+     "name": "Kant, Anton",
+     "nr": 8,
+     "einsaetze": 4,
+     "tore": 5,
+     "7m_tore": 0,
+     "7m_versuche": 1,
+     "zeitstrafen": 0,
+     "gelb": 0,
+     "rot": 0,
+     "tore_pro_spiel": 1.25
     },
     {
      "name": "Razen, Mica Bane",
-     "nr": 9,
-     "einsaetze": 2,
+     "nr": 2,
+     "einsaetze": 3,
      "tore": 2,
      "7m_tore": 0,
      "7m_versuche": 0,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 1.0
+     "tore_pro_spiel": 0.67
     },
     {
      "name": "Gross, Nima Elias",
@@ -5970,18 +5984,6 @@
      "gelb": 0,
      "rot": 0,
      "tore_pro_spiel": 1.0
-    },
-    {
-     "name": "Kant, Anton",
-     "nr": 10,
-     "einsaetze": 3,
-     "tore": 1,
-     "7m_tore": 0,
-     "7m_versuche": 1,
-     "zeitstrafen": 0,
-     "gelb": 0,
-     "rot": 0,
-     "tore_pro_spiel": 0.33
     },
     {
      "name": "Köth, Fiete",
@@ -6022,7 +6024,7 @@
     {
      "name": "Appel, Leopold",
      "nr": 16,
-     "einsaetze": 2,
+     "einsaetze": 3,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -6127,25 +6129,25 @@
     },
     {
      "rang": 2,
-     "mannschaft": "TV Hüttenberg II",
-     "spiele": 6,
-     "s": 4,
-     "u": 1,
-     "n": 1,
-     "tore": "175:118",
-     "diff": "+57",
-     "punkte": "9:3"
+     "mannschaft": "SG Rechtenbach",
+     "spiele": 7,
+     "s": 5,
+     "u": 0,
+     "n": 2,
+     "tore": "168:119",
+     "diff": "+49",
+     "punkte": "10:4"
     },
     {
      "rang": 3,
-     "mannschaft": "SG Rechtenbach",
-     "spiele": 6,
+     "mannschaft": "TV Hüttenberg II",
+     "spiele": 7,
      "s": 4,
-     "u": 0,
+     "u": 1,
      "n": 2,
-     "tore": "140:93",
-     "diff": "+47",
-     "punkte": "8:4"
+     "tore": "201:146",
+     "diff": "+55",
+     "punkte": "9:5"
     },
     {
      "rang": 4,
@@ -6278,9 +6280,11 @@
      "nr": "31",
      "heim": "TV Hüttenberg II",
      "gast": "SG Rechtenbach",
-     "ergebnis": null,
-     "meeting": null,
-     "genehmigt": false
+     "ergebnis": "26:28",
+     "meeting": "8380689",
+     "genehmigt": true,
+     "halbzeit": "10:18",
+     "ort": "Sporthalle Hüttenberg"
     },
     {
      "tag": "Sa",
@@ -6342,50 +6346,50 @@
     {
      "name": "Razen, Mica Bane",
      "nr": 9,
-     "einsaetze": 5,
-     "tore": 41,
+     "einsaetze": 6,
+     "tore": 43,
      "7m_tore": 2,
      "7m_versuche": 5,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 8.2
+     "tore_pro_spiel": 7.17
+    },
+    {
+     "name": "Lehwalder, Karl",
+     "nr": 4,
+     "einsaetze": 6,
+     "tore": 39,
+     "7m_tore": 1,
+     "7m_versuche": 2,
+     "zeitstrafen": 0,
+     "gelb": 0,
+     "rot": 0,
+     "tore_pro_spiel": 6.5
     },
     {
      "name": "Kant, Anton",
      "nr": 6,
-     "einsaetze": 6,
-     "tore": 28,
+     "einsaetze": 7,
+     "tore": 33,
      "7m_tore": 4,
      "7m_versuche": 6,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 4.67
-    },
-    {
-     "name": "Lehwalder, Karl",
-     "nr": 10,
-     "einsaetze": 5,
-     "tore": 26,
-     "7m_tore": 0,
-     "7m_versuche": 0,
-     "zeitstrafen": 0,
-     "gelb": 0,
-     "rot": 0,
-     "tore_pro_spiel": 5.2
+     "tore_pro_spiel": 4.71
     },
     {
      "name": "Hanel, Finn",
      "nr": 3,
-     "einsaetze": 6,
-     "tore": 20,
+     "einsaetze": 7,
+     "tore": 21,
      "7m_tore": 0,
      "7m_versuche": 0,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 3.33
+     "tore_pro_spiel": 3.0
     },
     {
      "name": "Schwalb, Lasse",
@@ -6412,16 +6416,28 @@
      "tore_pro_spiel": 5.0
     },
     {
-     "name": "Gross, Nima Elias",
-     "nr": 14,
-     "einsaetze": 4,
-     "tore": 7,
+     "name": "Ulm, Theo",
+     "nr": 10,
+     "einsaetze": 5,
+     "tore": 10,
      "7m_tore": 0,
      "7m_versuche": 0,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 1.75
+     "tore_pro_spiel": 2.0
+    },
+    {
+     "name": "Gross, Nima Elias",
+     "nr": 14,
+     "einsaetze": 5,
+     "tore": 8,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "zeitstrafen": 0,
+     "gelb": 0,
+     "rot": 0,
+     "tore_pro_spiel": 1.6
     },
     {
      "name": "Kant, Matti",
@@ -6436,28 +6452,16 @@
      "tore_pro_spiel": 2.33
     },
     {
-     "name": "Ulm, Theo",
-     "nr": 15,
-     "einsaetze": 4,
-     "tore": 6,
-     "7m_tore": 0,
-     "7m_versuche": 0,
-     "zeitstrafen": 0,
-     "gelb": 0,
-     "rot": 0,
-     "tore_pro_spiel": 1.5
-    },
-    {
      "name": "Müller, Noah",
-     "nr": 8,
-     "einsaetze": 5,
+     "nr": 7,
+     "einsaetze": 6,
      "tore": 4,
      "7m_tore": 0,
      "7m_versuche": 1,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 0.8
+     "tore_pro_spiel": 0.67
     },
     {
      "name": "Olbrich, Finn Luca",
@@ -6474,6 +6478,18 @@
     {
      "name": "Linnemann, Ole",
      "nr": 11,
+     "einsaetze": 5,
+     "tore": 3,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "zeitstrafen": 0,
+     "gelb": 0,
+     "rot": 0,
+     "tore_pro_spiel": 0.6
+    },
+    {
+     "name": "Loos, Phil",
+     "nr": 8,
      "einsaetze": 4,
      "tore": 3,
      "7m_tore": 0,
@@ -6484,28 +6500,16 @@
      "tore_pro_spiel": 0.75
     },
     {
-     "name": "Loos, Phil",
-     "nr": 6,
-     "einsaetze": 3,
-     "tore": 3,
-     "7m_tore": 0,
-     "7m_versuche": 0,
-     "zeitstrafen": 0,
-     "gelb": 0,
-     "rot": 0,
-     "tore_pro_spiel": 1.0
-    },
-    {
      "name": "Brunda, Mitja",
-     "nr": 13,
-     "einsaetze": 5,
+     "nr": 15,
+     "einsaetze": 6,
      "tore": 1,
      "7m_tore": 0,
      "7m_versuche": 0,
      "zeitstrafen": 0,
      "gelb": 0,
      "rot": 0,
-     "tore_pro_spiel": 0.2
+     "tore_pro_spiel": 0.17
     },
     {
      "name": "Faber, Tom",
@@ -6593,16 +6597,27 @@
     {
      "rang": 1,
      "mannschaft": "TV Hüttenberg",
-     "spiele": 7,
-     "s": 7,
+     "spiele": 8,
+     "s": 8,
      "u": 0,
      "n": 0,
-     "tore": "35:0",
-     "diff": "+35",
-     "punkte": "14:0"
+     "tore": "70:11",
+     "diff": "+59",
+     "punkte": "16:0"
     },
     {
      "rang": 2,
+     "mannschaft": "mJSG Heuchelheim/Bieber",
+     "spiele": 8,
+     "s": 6,
+     "u": 0,
+     "n": 2,
+     "tore": "63:19",
+     "diff": "+44",
+     "punkte": "12:4"
+    },
+    {
+     "rang": 3,
      "mannschaft": "TSG 1883 Lollar",
      "spiele": 8,
      "s": 6,
@@ -6613,29 +6628,7 @@
      "punkte": "12:4"
     },
     {
-     "rang": 3,
-     "mannschaft": "mJSG Heuchelheim/Bieber",
-     "spiele": 7,
-     "s": 5,
-     "u": 0,
-     "n": 2,
-     "tore": "25:10",
-     "diff": "+15",
-     "punkte": "10:4"
-    },
-    {
      "rang": 4,
-     "mannschaft": "HSG Hungen/Lich",
-     "spiele": 7,
-     "s": 2,
-     "u": 0,
-     "n": 5,
-     "tore": "10:25",
-     "diff": "-15",
-     "punkte": "4:10"
-    },
-    {
-     "rang": 5,
      "mannschaft": "HSG Linden",
      "spiele": 8,
      "s": 2,
@@ -6646,15 +6639,26 @@
      "punkte": "4:12"
     },
     {
+     "rang": 5,
+     "mannschaft": "HSG Hungen/Lich",
+     "spiele": 8,
+     "s": 2,
+     "u": 0,
+     "n": 6,
+     "tore": "21:60",
+     "diff": "-39",
+     "punkte": "4:12"
+    },
+    {
      "rang": 6,
      "mannschaft": "HSG Kleenh.-Langg.",
-     "spiele": 7,
+     "spiele": 8,
      "s": 0,
      "u": 0,
-     "n": 7,
-     "tore": "0:35",
-     "diff": "-35",
-     "punkte": "0:14"
+     "n": 8,
+     "tore": "9:73",
+     "diff": "-64",
+     "punkte": "0:16"
     }
    ],
    "spiele": [
@@ -6756,9 +6760,11 @@
      "nr": "24",
      "heim": "TV Hüttenberg",
      "gast": "HSG Hungen/Lich",
-     "ergebnis": null,
-     "meeting": null,
-     "genehmigt": false
+     "ergebnis": "2:0",
+     "meeting": "8472497",
+     "genehmigt": false,
+     "halbzeit": "22:6",
+     "ort": "Sporthalle Hüttenberg"
     },
     {
      "tag": "Sa",
@@ -6842,7 +6848,7 @@
     {
      "name": "Bierstedt, Noel",
      "nr": 1,
-     "einsaetze": 7,
+     "einsaetze": 8,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -6866,7 +6872,7 @@
     {
      "name": "Faber, Tom",
      "nr": 6,
-     "einsaetze": 6,
+     "einsaetze": 7,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -6890,7 +6896,7 @@
     {
      "name": "Kunz, Hannes",
      "nr": 11,
-     "einsaetze": 3,
+     "einsaetze": 4,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -6902,7 +6908,7 @@
     {
      "name": "Köth, Fiete",
      "nr": 10,
-     "einsaetze": 5,
+     "einsaetze": 6,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -6914,7 +6920,7 @@
     {
      "name": "Laudt, Lenni",
      "nr": 4,
-     "einsaetze": 7,
+     "einsaetze": 8,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -6926,7 +6932,7 @@
     {
      "name": "Laudt, Leo",
      "nr": 7,
-     "einsaetze": 7,
+     "einsaetze": 8,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -6938,7 +6944,7 @@
     {
      "name": "Meissner, Louis",
      "nr": 2,
-     "einsaetze": 3,
+     "einsaetze": 4,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -6986,7 +6992,7 @@
     {
      "name": "Schwalb, Lasse",
      "nr": 5,
-     "einsaetze": 7,
+     "einsaetze": 8,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -7008,9 +7014,21 @@
      "tore_pro_spiel": 0.0
     },
     {
+     "name": "Wolter, Henry",
+     "nr": 8,
+     "einsaetze": 1,
+     "tore": 0,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "zeitstrafen": 0,
+     "gelb": 0,
+     "rot": 0,
+     "tore_pro_spiel": 0.0
+    },
+    {
      "name": "Wolter, Oskar",
      "nr": 17,
-     "einsaetze": 4,
+     "einsaetze": 5,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -7066,13 +7084,13 @@
     {
      "rang": 4,
      "mannschaft": "TV Hüttenberg II",
-     "spiele": 6,
-     "s": 2,
+     "spiele": 7,
+     "s": 3,
      "u": 1,
      "n": 3,
-     "tore": "11:16",
-     "diff": "-5",
-     "punkte": "5:7"
+     "tore": "32:31",
+     "diff": "+1",
+     "punkte": "7:7"
     },
     {
      "rang": 5,
@@ -7088,13 +7106,13 @@
     {
      "rang": 6,
      "mannschaft": "HSG Marburg",
-     "spiele": 6,
+     "spiele": 7,
      "s": 1,
      "u": 0,
-     "n": 5,
-     "tore": "5:25",
-     "diff": "-20",
-     "punkte": "2:10"
+     "n": 6,
+     "tore": "20:46",
+     "diff": "-26",
+     "punkte": "2:12"
     },
     {
      "rang": 7,
@@ -7194,9 +7212,11 @@
      "nr": "29",
      "heim": "TV Hüttenberg II",
      "gast": "HSG Marburg",
-     "ergebnis": null,
-     "meeting": null,
-     "genehmigt": false
+     "ergebnis": "2:0",
+     "meeting": "8380987",
+     "genehmigt": false,
+     "halbzeit": "13:7",
+     "ort": "Sporthalle Hüttenberg"
     },
     {
      "tag": "So",
@@ -7258,7 +7278,7 @@
     {
      "name": "Derr, Adrian",
      "nr": 18,
-     "einsaetze": 5,
+     "einsaetze": 6,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -7270,7 +7290,7 @@
     {
      "name": "Gawenda, Leo",
      "nr": 12,
-     "einsaetze": 6,
+     "einsaetze": 7,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -7282,7 +7302,7 @@
     {
      "name": "Georgiev, Matey",
      "nr": 16,
-     "einsaetze": 6,
+     "einsaetze": 7,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -7306,7 +7326,7 @@
     {
      "name": "Kämpf, Theo",
      "nr": 4,
-     "einsaetze": 4,
+     "einsaetze": 5,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -7318,7 +7338,7 @@
     {
      "name": "Lossack, Valentin",
      "nr": 7,
-     "einsaetze": 6,
+     "einsaetze": 7,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -7354,7 +7374,7 @@
     {
      "name": "Müller, Moritz",
      "nr": 13,
-     "einsaetze": 3,
+     "einsaetze": 4,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -7366,7 +7386,7 @@
     {
      "name": "Petry, Robin",
      "nr": 9,
-     "einsaetze": 5,
+     "einsaetze": 6,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -7378,7 +7398,7 @@
     {
      "name": "Redmer, Mats Oskar",
      "nr": 14,
-     "einsaetze": 5,
+     "einsaetze": 6,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -7390,7 +7410,7 @@
     {
      "name": "Repper, Theo",
      "nr": 10,
-     "einsaetze": 6,
+     "einsaetze": 7,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -7402,7 +7422,7 @@
     {
      "name": "Weller, Niklas",
      "nr": 17,
-     "einsaetze": 6,
+     "einsaetze": 7,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -7414,7 +7434,7 @@
     {
      "name": "Wiener, Moritz",
      "nr": 8,
-     "einsaetze": 4,
+     "einsaetze": 5,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -7426,7 +7446,7 @@
     {
      "name": "Woki, Nicolas",
      "nr": 2,
-     "einsaetze": 4,
+     "einsaetze": 5,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -7461,13 +7481,13 @@
     {
      "rang": 1,
      "mannschaft": "HSG Ahnatal/Calden",
-     "spiele": 11,
-     "s": 11,
+     "spiele": 12,
+     "s": 12,
      "u": 0,
      "n": 0,
-     "tore": "421:222",
-     "diff": "+199",
-     "punkte": "22:0"
+     "tore": "465:247",
+     "diff": "+218",
+     "punkte": "24:0"
     },
     {
      "rang": 2,
@@ -7482,17 +7502,6 @@
     },
     {
      "rang": 3,
-     "mannschaft": "wJSG Bieber/Heuchelheim",
-     "spiele": 11,
-     "s": 6,
-     "u": 0,
-     "n": 5,
-     "tore": "344:340",
-     "diff": "+4",
-     "punkte": "12:10"
-    },
-    {
-     "rang": 4,
      "mannschaft": "HSG EppLa",
      "spiele": 12,
      "s": 6,
@@ -7500,6 +7509,17 @@
      "n": 6,
      "tore": "349:323",
      "diff": "+26",
+     "punkte": "12:12"
+    },
+    {
+     "rang": 4,
+     "mannschaft": "wJSG Bieber/Heuchelheim",
+     "spiele": 12,
+     "s": 6,
+     "u": 0,
+     "n": 6,
+     "tore": "369:384",
+     "diff": "-15",
      "punkte": "12:12"
     },
     {
@@ -8149,6 +8169,17 @@
     },
     {
      "rang": 7,
+     "mannschaft": "TUS Vollnkirchen",
+     "spiele": 11,
+     "s": 4,
+     "u": 0,
+     "n": 7,
+     "tore": "296:319",
+     "diff": "-23",
+     "punkte": "8:14"
+    },
+    {
+     "rang": 8,
      "mannschaft": "HSG Dutenh./Münchholzh.",
      "spiele": 10,
      "s": 3,
@@ -8159,26 +8190,15 @@
      "punkte": "7:13"
     },
     {
-     "rang": 8,
-     "mannschaft": "TUS Vollnkirchen",
-     "spiele": 10,
-     "s": 3,
-     "u": 0,
-     "n": 7,
-     "tore": "264:292",
-     "diff": "-28",
-     "punkte": "6:14"
-    },
-    {
      "rang": 9,
      "mannschaft": "JSGwB Niedergirmes/Aßlar",
-     "spiele": 10,
+     "spiele": 11,
      "s": 1,
      "u": 1,
-     "n": 8,
-     "tore": "214:325",
-     "diff": "-111",
-     "punkte": "3:17"
+     "n": 9,
+     "tore": "241:357",
+     "diff": "-116",
+     "punkte": "3:19"
     },
     {
      "rang": 10,
@@ -8633,24 +8653,24 @@
     {
      "rang": 1,
      "mannschaft": "HSG Dutenh./Münchholzh.",
-     "spiele": 10,
-     "s": 10,
+     "spiele": 11,
+     "s": 11,
      "u": 0,
      "n": 0,
-     "tore": "339:208",
-     "diff": "+131",
-     "punkte": "20:0"
+     "tore": "373:237",
+     "diff": "+136",
+     "punkte": "22:0"
     },
     {
      "rang": 2,
      "mannschaft": "HSG Kleenh.-Langg. II",
-     "spiele": 9,
+     "spiele": 10,
      "s": 8,
      "u": 0,
-     "n": 1,
-     "tore": "284:191",
-     "diff": "+93",
-     "punkte": "16:2"
+     "n": 2,
+     "tore": "313:225",
+     "diff": "+88",
+     "punkte": "16:4"
     },
     {
      "rang": 3,
@@ -8665,25 +8685,25 @@
     },
     {
      "rang": 4,
-     "mannschaft": "HSG Linden",
-     "spiele": 10,
+     "mannschaft": "HSG Hungen/Lich II",
+     "spiele": 11,
      "s": 7,
      "u": 0,
-     "n": 3,
-     "tore": "289:224",
-     "diff": "+65",
-     "punkte": "14:6"
+     "n": 4,
+     "tore": "373:290",
+     "diff": "+83",
+     "punkte": "14:8"
     },
     {
      "rang": 5,
-     "mannschaft": "HSG Hungen/Lich II",
-     "spiele": 10,
-     "s": 6,
+     "mannschaft": "HSG Linden",
+     "spiele": 11,
+     "s": 7,
      "u": 0,
      "n": 4,
-     "tore": "337:257",
-     "diff": "+80",
-     "punkte": "12:8"
+     "tore": "322:260",
+     "diff": "+62",
+     "punkte": "14:8"
     },
     {
      "rang": 6,
@@ -9661,34 +9681,23 @@
      "s": 7,
      "u": 0,
      "n": 0,
-     "tore": "47:11",
-     "diff": "+36",
+     "tore": "35:0",
+     "diff": "+35",
      "punkte": "14:0"
     },
     {
      "rang": 2,
      "mannschaft": "HSG Hungen/Lich",
      "spiele": 7,
-     "s": 5,
-     "u": 1,
+     "s": 6,
+     "u": 0,
      "n": 1,
-     "tore": "35:15",
-     "diff": "+20",
-     "punkte": "11:3"
+     "tore": "30:5",
+     "diff": "+25",
+     "punkte": "12:2"
     },
     {
      "rang": 3,
-     "mannschaft": "HSG Linden",
-     "spiele": 7,
-     "s": 3,
-     "u": 1,
-     "n": 3,
-     "tore": "25:25",
-     "diff": "0",
-     "punkte": "7:7"
-    },
-    {
-     "rang": 4,
      "mannschaft": "HSG Gedern/Nidda",
      "spiele": 6,
      "s": 3,
@@ -9699,15 +9708,26 @@
      "punkte": "6:6"
     },
     {
-     "rang": 5,
-     "mannschaft": "HSG Pohlheim",
-     "spiele": 6,
-     "s": 2,
+     "rang": 4,
+     "mannschaft": "HSG Linden",
+     "spiele": 7,
+     "s": 3,
      "u": 0,
      "n": 4,
-     "tore": "10:20",
-     "diff": "-10",
-     "punkte": "4:8"
+     "tore": "15:20",
+     "diff": "-5",
+     "punkte": "6:8"
+    },
+    {
+     "rang": 5,
+     "mannschaft": "HSG Pohlheim",
+     "spiele": 7,
+     "s": 3,
+     "u": 0,
+     "n": 4,
+     "tore": "15:20",
+     "diff": "-5",
+     "punkte": "6:8"
     },
     {
      "rang": 6,
@@ -9716,20 +9736,20 @@
      "s": 2,
      "u": 0,
      "n": 5,
-     "tore": "21:37",
-     "diff": "-16",
+     "tore": "10:25",
+     "diff": "-15",
      "punkte": "4:10"
     },
     {
      "rang": 7,
      "mannschaft": "HSG Kleenh.-Langg.",
-     "spiele": 6,
+     "spiele": 7,
      "s": 0,
      "u": 0,
-     "n": 6,
-     "tore": "0:30",
-     "diff": "-30",
-     "punkte": "0:12"
+     "n": 7,
+     "tore": "0:35",
+     "diff": "-35",
+     "punkte": "0:14"
     }
    ],
    "spiele": [
@@ -9820,8 +9840,8 @@
      "gast": "TV Hüttenberg",
      "ergebnis": "0:2",
      "meeting": "8382171",
-     "genehmigt": false,
-     "halbzeit": "7:8",
+     "genehmigt": true,
+     "halbzeit": "0:0",
      "ort": "Halle am Seebach"
     },
     {
@@ -10031,42 +10051,42 @@
      "s": 10,
      "u": 0,
      "n": 1,
-     "tore": "81:8",
-     "diff": "+73",
+     "tore": "50:5",
+     "diff": "+45",
      "punkte": "20:2"
     },
     {
      "rang": 2,
+     "mannschaft": "HSG Wettertal",
+     "spiele": 11,
+     "s": 8,
+     "u": 0,
+     "n": 3,
+     "tore": "40:15",
+     "diff": "+25",
+     "punkte": "16:6"
+    },
+    {
+     "rang": 3,
      "mannschaft": "wJSG Florstadt/Gettenau",
      "spiele": 11,
      "s": 8,
      "u": 0,
      "n": 3,
-     "tore": "45:21",
-     "diff": "+24",
+     "tore": "40:15",
+     "diff": "+25",
      "punkte": "16:6"
-    },
-    {
-     "rang": 3,
-     "mannschaft": "HSG Wettertal",
-     "spiele": 10,
-     "s": 7,
-     "u": 0,
-     "n": 3,
-     "tore": "35:15",
-     "diff": "+20",
-     "punkte": "14:6"
     },
     {
      "rang": 4,
      "mannschaft": "TV Hüttenberg II",
-     "spiele": 10,
-     "s": 6,
+     "spiele": 11,
+     "s": 7,
      "u": 1,
      "n": 3,
-     "tore": "32:17",
-     "diff": "+15",
-     "punkte": "13:7"
+     "tore": "37:17",
+     "diff": "+20",
+     "punkte": "15:7"
     },
     {
      "rang": 5,
@@ -10075,64 +10095,64 @@
      "s": 6,
      "u": 0,
      "n": 4,
-     "tore": "36:25",
-     "diff": "+11",
+     "tore": "30:20",
+     "diff": "+10",
      "punkte": "12:8"
     },
     {
      "rang": 6,
      "mannschaft": "HSG Wettenberg",
-     "spiele": 10,
+     "spiele": 11,
      "s": 5,
      "u": 1,
-     "n": 4,
-     "tore": "42:33",
-     "diff": "+9",
-     "punkte": "11:9"
+     "n": 5,
+     "tore": "42:38",
+     "diff": "+4",
+     "punkte": "11:11"
     },
     {
      "rang": 7,
      "mannschaft": "TSV Södel",
-     "spiele": 10,
+     "spiele": 11,
      "s": 4,
      "u": 0,
-     "n": 6,
-     "tore": "20:30",
-     "diff": "-10",
-     "punkte": "8:12"
+     "n": 7,
+     "tore": "20:35",
+     "diff": "-15",
+     "punkte": "8:14"
     },
     {
      "rang": 8,
+     "mannschaft": "HSG Lumdatal",
+     "spiele": 10,
+     "s": 2,
+     "u": 0,
+     "n": 8,
+     "tore": "5:40",
+     "diff": "-35",
+     "punkte": "4:16"
+    },
+    {
+     "rang": 9,
      "mannschaft": "TSV Griedel",
      "spiele": 11,
      "s": 2,
      "u": 0,
      "n": 9,
-     "tore": "13:76",
-     "diff": "-63",
-     "punkte": "4:18"
-    },
-    {
-     "rang": 9,
-     "mannschaft": "HSG Lumdatal",
-     "spiele": 9,
-     "s": 1,
-     "u": 0,
-     "n": 8,
-     "tore": "5:40",
+     "tore": "10:45",
      "diff": "-35",
-     "punkte": "2:16"
+     "punkte": "4:18"
     },
     {
      "rang": 10,
      "mannschaft": "HSG Linden II",
-     "spiele": 10,
+     "spiele": 11,
      "s": 1,
      "u": 0,
-     "n": 9,
+     "n": 10,
      "tore": "16:60",
      "diff": "-44",
-     "punkte": "2:18"
+     "punkte": "2:20"
     }
    ],
    "spiele": [
@@ -10273,9 +10293,11 @@
      "nr": "54",
      "heim": "TV Hüttenberg II",
      "gast": "HSG Wettenberg",
-     "ergebnis": null,
-     "meeting": null,
-     "genehmigt": false
+     "ergebnis": "2:0",
+     "meeting": "8382316",
+     "genehmigt": true,
+     "halbzeit": "0:0",
+     "ort": "Sporthalle Hüttenberg"
     },
     {
      "tag": "So",
@@ -10359,7 +10381,7 @@
     {
      "name": "Dietrich, Hanne",
      "nr": 18,
-     "einsaetze": 9,
+     "einsaetze": 10,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -10371,7 +10393,7 @@
     {
      "name": "Faber, Emma Leni",
      "nr": 15,
-     "einsaetze": 6,
+     "einsaetze": 7,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -10383,7 +10405,7 @@
     {
      "name": "Faber, Livia",
      "nr": 8,
-     "einsaetze": 5,
+     "einsaetze": 6,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -10395,7 +10417,7 @@
     {
      "name": "Goy, Emelie",
      "nr": 11,
-     "einsaetze": 10,
+     "einsaetze": 11,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -10407,7 +10429,7 @@
     {
      "name": "Herold, Mila",
      "nr": 6,
-     "einsaetze": 10,
+     "einsaetze": 11,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -10431,7 +10453,7 @@
     {
      "name": "Kunert, Anna Clara Paulina Sophie",
      "nr": 10,
-     "einsaetze": 9,
+     "einsaetze": 10,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -10443,7 +10465,7 @@
     {
      "name": "Küster, Lotta",
      "nr": 7,
-     "einsaetze": 6,
+     "einsaetze": 7,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -10455,7 +10477,7 @@
     {
      "name": "Linnemann, Anni",
      "nr": 9,
-     "einsaetze": 7,
+     "einsaetze": 8,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -10467,7 +10489,7 @@
     {
      "name": "Scholz, Elea",
      "nr": 4,
-     "einsaetze": 8,
+     "einsaetze": 9,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -10479,7 +10501,7 @@
     {
      "name": "Trappmann, Mila",
      "nr": 2,
-     "einsaetze": 6,
+     "einsaetze": 7,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -10491,7 +10513,7 @@
     {
      "name": "Volk, Mathilde",
      "nr": 5,
-     "einsaetze": 10,
+     "einsaetze": 11,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -10503,7 +10525,7 @@
     {
      "name": "Yalaz, Tuana",
      "nr": 13,
-     "einsaetze": 7,
+     "einsaetze": 8,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
@@ -10515,7 +10537,7 @@
     {
      "name": "Zörb, Hanna Malou",
      "nr": 3,
-     "einsaetze": 7,
+     "einsaetze": 8,
      "tore": 0,
      "7m_tore": 0,
      "7m_versuche": 0,
